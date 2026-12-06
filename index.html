@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça os tapetes artesanais da loja Fio de Luz.">
+    <title>Fio de Luz | Tapetes artesanais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="botao" href="#contato">Contato</a>
+
+        <a class="nome-loja" href="index2.html" aria-label="Fio de Luz - página inicial">
+            Fio de Luz
+        </a>
+
+        <nav class="navegacao-principal" aria-label="Navegação principal">
+            <a class="botao" href="#produtos">Produtos</a>
+            <a class="botao" href="favoritos.html">Favoritos</a>
+            <a class="botao" href="#sobre">Sobre</a>
+        </nav>
+    </header>
+
+    <main id="inicio">
+        <section class="apresentacao">
+            <h1>Conheça nossos tapetes e encontre o seu ideal.</h1>
+            <h2>Tapetes disponíveis para venda</h2>
+            <hr>
+        </section>
+
+        <section class="barra-pesquisa" aria-label="Pesquisar produtos">
+            <form id="product-search-form" role="search">
+                <label for="product-search">Pesquisar tapetes pelo nome</label>
+                <div class="campo-pesquisa">
+                    <input
+                        type="search"
+                        id="product-search"
+                        name="search"
+                        placeholder="Digite o nome de um tapete..."
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="botao-pesquisar">Pesquisar</button>
+                </div>
+            </form>
+            <p id="search-feedback" class="mensagem-pesquisa" aria-live="polite"></p>
+        </section>
+
+        <section class="produtos" id="produtos" aria-label="Lista de produtos">
+            <article class="caixa-produto" data-product-id="tapete-elegante">
+                <img src="./img/tapete3.jpg" alt="Tapete artesanal elegante">
+                <h3>Tapete Elegante</h3>
+                <p>Tapete artesanal, delicado e confortável.</p>
+                <span class="preco">R$ 120,00</span>
+
+                <div class="acoes-produto">
+                    <button class="botao-comprar" type="button"
+                            data-action="view-details" data-product-id="tapete-elegante">
+                        Ver detalhes
+                    </button>
+                    <button class="botao-favorito" type="button"
+                            data-action="toggle-favorite" data-product-id="tapete-elegante"
+                            aria-label="Adicionar Tapete Elegante aos favoritos"
+                            aria-pressed="false">
+                        ♡ Favoritar
+                    </button>
+                </div>
+            </article>
+
+            <article class="caixa-produto" data-product-id="tapete-floral">
+                <img src="./img/tapete2.jpg" alt="Tapete decorativo floral">
+                <h3>Tapete Floral</h3>
+                <p>Um toque especial de delicadeza para sua casa.</p>
+                <span class="preco">R$ 150,00</span>
+
+                <div class="acoes-produto">
+                    <button class="botao-comprar" type="button"
+                            data-action="view-details" data-product-id="tapete-floral">
+                        Ver detalhes
+                    </button>
+                    <button class="botao-favorito" type="button"
+                            data-action="toggle-favorite" data-product-id="tapete-floral"
+                            aria-label="Adicionar Tapete Floral aos favoritos"
+                            aria-pressed="false">
+                        ♡ Favoritar
+                    </button>
+                </div>
+            </article>
+
+            <article class="caixa-produto" data-product-id="tapete-redondo">
+                <img src="./img/tepete1.jpg" alt="Tapete artesanal redondo">
+                <h3>Tapete Redondo</h3>
+                <p>Beleza e aconchego para qualquer ambiente.</p>
+                <span class="preco">R$ 100,00</span>
+
+                <div class="acoes-produto">
+                    <button class="botao-comprar" type="button"
+                            data-action="view-details" data-product-id="tapete-redondo">
+                        Ver detalhes
+                    </button>
+                    <button class="botao-favorito" type="button"
+                            data-action="toggle-favorite" data-product-id="tapete-redondo"
+                            aria-label="Adicionar Tapete Redondo aos favoritos"
+                            aria-pressed="false">
+                        ♡ Favoritar
+                    </button>
+                </div>
+            </article>
+        </section>
+
+        <section class="secao-informativa" id="sobre">
+            <h2>Sobre a Fio de Luz</h2>
+            <p>Conheça nossa loja e nossos tapetes artesanais.</p>
+        </section>
+
+        <section class="secao-informativa" id="contato">
+            <h2>Contato</h2>
+            <p>Entre em contato para saber mais sobre nossos produtos.</p>
+        </section>
+    </main>
+
+    <dialog class="modal-detalhes" id="product-details-dialog" aria-labelledby="details-title">
+        <button type="button" class="botao-fechar-detalhes"
+                data-action="close-details" aria-label="Fechar detalhes">
+            &times;
+        </button>
+        <div id="product-details-content">
+            <img id="details-image" src="" alt="">
+            <div class="conteudo-detalhes">
+                <h2 id="details-title">Detalhes do produto</h2>
+                <p id="details-description"></p>
+                <span id="details-price" class="preco"></span>
+            </div>
+        </div>
+    </dialog>
+
+    <footer class="rodape">
+        <p>Fio de Luz.</p>
+    </footer>
+</body>
+</html>
