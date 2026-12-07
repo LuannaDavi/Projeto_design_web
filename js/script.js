@@ -5,21 +5,21 @@ const produtos = [
         nome: "Tapete Elegante",
         descricao: "Tapete artesanal, delicado e confortável.",
         preco: "R$ 120,00",
-        imagem: "./img/tapete3.jpg"
+        imagem: "./img/tapete3.jpeg"
     },
     {
         id: "tapete-floral",
         nome: "Tapete Floral",
         descricao: "Um toque especial de delicadeza para sua casa.",
         preco: "R$ 150,00",
-        imagem: "./img/tapete2.jpg"
+        imagem: "./img/tapete1.jpeg"
     },
     {
         id: "tapete-redondo",
         nome: "Tapete Redondo",
         descricao: "Beleza e aconchego para qualquer ambiente.",
         preco: "R$ 100,00",
-        imagem: "./img/tepete1.jpg"
+        imagem: "./img/tapete2.jpeg"
     }
 ];
 
